@@ -1,0 +1,89 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Testing
+coverage/
+
+# Production
+build/
+dist/
+dev-dist/
+
+# Misc
+.DS_Store
+
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Firebase
+serviceAccountKey.json
+.firebase/
+firebase-debug.log*
+firebase-debug.*.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.envq
+.envv
+!.env.example
+
+# Firebase config
+initFirestore.ts
+
+# Keys and secrets
+*.key
+*.pem
+*.cert
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+
+# Service account keys
+*-service-account.json
+service-account-*.json
+serviceAccountKey.json
+service-account.json
+
+# API keys
+api-keys.json
+keys.json
+credentials.json
+
+# Local Netlify folder
+.netlify
+
+# Sensitive files with hardcoded keys
+check-existing-users.js
+check-pending-users.js
+cleanup-new-pending.js
+debug-auth.js
+fix-user-id.js
+check-jwt-user.js
+cleanup-duplicate-user.js
+cleanup-duplicates.js
+fix-afiifi-user.js
+improved-auth-logic.js
+backend-auth-fix.js
+backend/debug-jwt.js
+backend/test-jwt-simple.js
+backend/test-jwt.js
+
+
